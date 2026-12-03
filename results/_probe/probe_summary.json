@@ -1,0 +1,82 @@
+[
+  {
+    "algo": "ppo",
+    "device": "cpu",
+    "train_seconds": 15.51,
+    "steps_per_second": 1289.67,
+    "timesteps": 20000,
+    "resolved_device": "cpu",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\ppo\\Walker2d-v5\\seed0"
+  },
+  {
+    "algo": "ppo",
+    "device": "cuda",
+    "train_seconds": 37.61,
+    "steps_per_second": 531.76,
+    "timesteps": 20000,
+    "resolved_device": "cuda",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\ppo\\Walker2d-v5\\seed0_cuda"
+  },
+  {
+    "algo": "sac",
+    "device": "cpu",
+    "train_seconds": 195.21,
+    "steps_per_second": 102.45,
+    "timesteps": 20000,
+    "resolved_device": "cpu",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\sac\\Walker2d-v5\\seed0"
+  },
+  {
+    "algo": "sac",
+    "device": "cuda",
+    "train_seconds": 193.38,
+    "steps_per_second": 103.43,
+    "timesteps": 20000,
+    "resolved_device": "cuda",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\sac\\Walker2d-v5\\seed0_cuda"
+  },
+  {
+    "algo": "td3",
+    "device": "cpu",
+    "train_seconds": 112.03,
+    "steps_per_second": 178.52,
+    "timesteps": 20000,
+    "resolved_device": "cpu",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\td3\\Walker2d-v5\\seed0"
+  },
+  {
+    "algo": "td3",
+    "device": "cuda",
+    "train_seconds": 99.54,
+    "steps_per_second": 200.92,
+    "timesteps": 20000,
+    "resolved_device": "cuda",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\td3\\Walker2d-v5\\seed0_cuda"
+  },
+  {
+    "algo": "ddpg",
+    "device": "cpu",
+    "train_seconds": 114.04,
+    "steps_per_second": 175.38,
+    "timesteps": 20000,
+    "resolved_device": "cpu",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\ddpg\\Walker2d-v5\\seed0"
+  },
+  {
+    "algo": "ddpg",
+    "device": "cuda",
+    "train_seconds": 115.25,
+    "steps_per_second": 173.53,
+    "timesteps": 20000,
+    "resolved_device": "cuda",
+    "versions_torch": "2.6.0+cu126",
+    "run_dir": "results\\_probe\\probe\\ddpg\\Walker2d-v5\\seed0_cuda"
+  }
+]

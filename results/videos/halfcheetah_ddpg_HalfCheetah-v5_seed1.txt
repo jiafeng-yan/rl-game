@@ -1,0 +1,1 @@
+algo=ddpg env=HalfCheetah-v5 exp=halfcheetah seed=1 suffix='' device=cuda return=5214.1 steps=1000

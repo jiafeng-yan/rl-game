@@ -1,0 +1,1 @@
+algo=td3 env=Walker2d-v5 exp=main seed=2 suffix='' device=cuda return=875.7 steps=254

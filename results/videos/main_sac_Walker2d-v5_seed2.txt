@@ -1,0 +1,1 @@
+algo=sac env=Walker2d-v5 exp=main seed=2 suffix='' device=cuda return=369.5 steps=156

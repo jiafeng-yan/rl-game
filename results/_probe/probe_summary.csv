@@ -1,0 +1,9 @@
+algo,device,train_seconds,steps_per_second,timesteps,resolved_device,versions_torch,run_dir
+ppo,cpu,15.51,1289.67,20000,cpu,2.6.0+cu126,results\_probe\probe\ppo\Walker2d-v5\seed0
+ppo,cuda,37.61,531.76,20000,cuda,2.6.0+cu126,results\_probe\probe\ppo\Walker2d-v5\seed0_cuda
+sac,cpu,195.21,102.45,20000,cpu,2.6.0+cu126,results\_probe\probe\sac\Walker2d-v5\seed0
+sac,cuda,193.38,103.43,20000,cuda,2.6.0+cu126,results\_probe\probe\sac\Walker2d-v5\seed0_cuda
+td3,cpu,112.03,178.52,20000,cpu,2.6.0+cu126,results\_probe\probe\td3\Walker2d-v5\seed0
+td3,cuda,99.54,200.92,20000,cuda,2.6.0+cu126,results\_probe\probe\td3\Walker2d-v5\seed0_cuda
+ddpg,cpu,114.04,175.38,20000,cpu,2.6.0+cu126,results\_probe\probe\ddpg\Walker2d-v5\seed0
+ddpg,cuda,115.25,173.53,20000,cuda,2.6.0+cu126,results\_probe\probe\ddpg\Walker2d-v5\seed0_cuda

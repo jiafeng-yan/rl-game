@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MuJoCo runtime log
+MUJOCO_LOG.TXT
+
+# Training artefacts: models, TensorBoard events and per-run logs.
+# ~265 MB of files that the documented commands reproduce exactly (see README §8).
+results/runs/
+results/logs/
+results/_archive_pre_fix/
+results/_incomplete/
+results/_preview_main/
+results/_smoke/
+results/_tmpfig/
+
+# Device probe: keep the summary tables the report cites, drop the 36 MB of models
+results/_probe/**
+!results/_probe/probe_summary.json
+!results/_probe/probe_summary.csv
+
+# Local scratch / QA scripts
+scratch/
+
+# OS noise
+.DS_Store
+Thumbs.db

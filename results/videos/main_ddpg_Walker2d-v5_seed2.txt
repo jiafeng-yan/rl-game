@@ -1,0 +1,1 @@
+algo=ddpg env=Walker2d-v5 exp=main seed=2 suffix='' device=cuda return=38.4 steps=72

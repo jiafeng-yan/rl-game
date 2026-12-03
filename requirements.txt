@@ -1,0 +1,31 @@
+# Python dependencies for the RL course design.
+# Verified on Windows 11 with Python 3.10.16 (conda env `rl_gym`).
+#
+#   conda create -n rl_gym python=3.10 -y
+#   conda activate rl_gym
+#   pip install -r requirements.txt
+
+gymnasium==1.1.1
+mujoco==3.17.0
+stable-baselines3==2.6.0
+
+# PyTorch: the CPU-only build is enough for these small MLPs; the cu126 build was
+# used here. Install the wheel matching your CUDA driver if you want GPU runs:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu126
+torch==2.6.0
+
+numpy==1.25.0
+pandas==2.2.3
+scipy==1.15.3
+matplotlib==3.10.1
+tensorboard==2.19.0
+
+# video / rendering of trained policies
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+moviepy==1.0.3
+
+# report generation (docx -> pdf needs LibreOffice installed separately)
+python-docx==1.2.0
+pymupdf==1.28.2
+psutil==7.0.0

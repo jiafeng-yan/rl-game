@@ -1,0 +1,1 @@
+algo=sac env=HalfCheetah-v5 exp=halfcheetah seed=1 suffix='' device=cuda return=5782.0 steps=1000

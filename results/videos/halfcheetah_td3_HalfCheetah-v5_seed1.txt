@@ -1,0 +1,1 @@
+algo=td3 env=HalfCheetah-v5 exp=halfcheetah seed=1 suffix='' device=cuda return=2208.4 steps=1000
